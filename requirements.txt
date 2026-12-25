@@ -1,0 +1,1 @@
+# stdlib only for demo; live mode uses Google Places + LLM APIs via env keys
